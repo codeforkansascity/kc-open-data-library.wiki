@@ -4,6 +4,8 @@
 * [KCPD Crime Data 2015, data.kcmo.gov](https://data.kcmo.org/Crime/KCPD-Crime-Data-2015/kbzx-7ehe) Crime data by address, type of crime, and over time. 
 Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if a crime happened at 414 East 12th Street it’s location is noted as 400 East 12th Street. Police does this to protect victims’ identities.
 
+* [Sex Offender Registry, Missouri State Highway Patrol](http://www.mshp.dps.mo.gov/CJ38/search.jsp) This page has a download tab, that downloads three .xls files.
+
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
 
@@ -91,8 +93,7 @@ You may be able to scrape it via the county APN -> For example > http://maps.jac
 ### Absentee owners
 A list of absentee owners by address - currently they go through KIVA and find properties where the property address does not match the owners address. 
 
-### Sexual offenders
-Comment: Eric R. KC does not keep this data. The State usually keeps it and may have it on their data portal. Maybe google “sexual predators KC” and see where the other sites are getting their data from?
+
 
 ### Foreclosures - county/state may be sources.
 
@@ -102,7 +103,6 @@ Most of this would come from the ACS and Census data. Would be super interesting
 
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
-
 
 
 
