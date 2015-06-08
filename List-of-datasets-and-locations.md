@@ -70,13 +70,13 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 
 ### GIS Data \ Templates
 
-## Data
+# Data
 
-## Map Templates
-# BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
+# Map Templates
+* BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
 Demo (http://bmcbride.github.io/bootleaf/) 
 Github Repository: (https://github.com/bmcbride/bootleaf)
-# BootGMap - Similar to BootLeaf, BootGMap was created for use with the Google Maps API - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
+* BootGMap - Similar to BootLeaf, BootGMap was created for use with the Google Maps API - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
 Demo (http://spatialconsortium.com/BootGMap) 
 Github Repository: (https://github.com/aimsmapper/BootGMap)
 
