@@ -77,8 +77,8 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 * BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
 Demo (http://bmcbride.github.io/bootleaf/) 
 Github Repository: (https://github.com/bmcbride/bootleaf)
-* BootGMap - Similar to BootLeaf, BootGMap was created for use with the Google Maps API, also responsive using Bootstrap and jQuery - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
-Demo (http://spatialconsortium.com/BootGMap) 
+* BootGMap - Similar to and based upon BootLeaf, BootGMap was created for use with the Google Maps API and accesses data stored in Google Fusion Tables, also responsive using Bootstrap and jQuery - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
+Live Demo (http://ims.jocogov.org/staging/BikeJoCo/) 
 Github Repository: (https://github.com/aimsmapper/BootGMap)
 
 # Future Datasets
@@ -119,7 +119,6 @@ Most of this would come from the ACS and Census data. Would be super interesting
 
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
-
 
 
 
