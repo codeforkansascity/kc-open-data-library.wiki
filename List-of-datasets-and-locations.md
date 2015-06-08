@@ -68,10 +68,16 @@ For reference: (http://marc-gis.maps.arcgis.com/apps/OnePane/basicviewer/index.h
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
-# GIS Data \ Templates
+# GIS Data \ API's \ Templates
 
 ### Data
 *Todo - Add links to various spatial data sources...
+
+### API's
+*Leaflet - Great map API with a small footprint and a good selection of plugins and engaged community, ideal for mobile map apps. 
+
+Homepage: (http://leafletjs.com/)
+Plugin Page (http://leafletjs.com/plugins.html)
 
 ### Map Templates
 * BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
@@ -119,7 +125,6 @@ Most of this would come from the ACS and Census data. Would be super interesting
 
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
-
 
 
 
