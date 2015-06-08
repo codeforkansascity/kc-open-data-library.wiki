@@ -68,16 +68,16 @@ For reference: (http://marc-gis.maps.arcgis.com/apps/OnePane/basicviewer/index.h
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
-### GIS Data \ Templates
+# GIS Data \ Templates
 
-# Data
+### Data
 *Todo - Add links to various spatial data sources...
 
-# Map Templates
+### Map Templates
 * BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
 Demo (http://bmcbride.github.io/bootleaf/) 
 Github Repository: (https://github.com/bmcbride/bootleaf)
-* BootGMap - Similar to BootLeaf, BootGMap was created for use with the Google Maps API - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
+* BootGMap - Similar to BootLeaf, BootGMap was created for use with the Google Maps API, also responsive using Bootstrap and jQuery - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House.
 Demo (http://spatialconsortium.com/BootGMap) 
 Github Repository: (https://github.com/aimsmapper/BootGMap)
 
