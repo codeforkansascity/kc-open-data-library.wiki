@@ -74,22 +74,33 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 *Todo - Add links to various spatial data sources...
 
 ### Map Templates
+
 * BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. Demo (http://bmcbride.github.io/bootleaf/) - Github Repository: (https://github.com/bmcbride/bootleaf)
 * BootGMap - Similar to and based upon BootLeaf, BootGMap was created for use with the Google Maps API and accesses data stored in Google Fusion Tables, also responsive using Bootstrap and jQuery - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House - please fork and add functionality \ improvements. Live Demo (http://ims.jocogov.org/staging/BikeJoCo/) - Github Repository: (https://github.com/aimsmapper/BootGMap)
 
 ### API's - just a few of the many, JavaScript only
+
 *Leaflet - Great open-source map API with a small footprint and a good selection of plugins (including Geocoding) and engaged community, ideal for mobile map apps. Homepage: (http://leafletjs.com/) - Plugin Page (http://leafletjs.com/plugins.html) - Tutorials: (http://leafletjs.com/examples.html)
+
 *Google Maps - The map API most users are familiar with - good if you can work within their licensing. Great if you need to use in conjunction with Google's vast list of API's, such as Geocoding and GeoLocation. Homepage: (https://developers.google.com/maps/documentation/javascript/tutorial) - Tutorials: (https://developers.google.com/maps/documentation/javascript/examples/) - 
+
 Microsoft (Bing) Maps API: (http://www.microsoft.com/maps/developers/web.aspx) - 
+
 Nokia Ovi (Here) Maps API: (http://api.maps.ovi.com/) - 
+
 MapQuest: (http://developer.mapquest.com/) - 
+
 OpenStreetMap API: (http://wiki.openstreetmap.org/wiki/API_v0.6)
 
 ### Routing \ Geocoding \ Map Services with free (but limited) subscriptions - excluding those already mentioned above...
 CartoDb: (https://cartodb.com/) - 
+
 MapBox: (https://www.mapbox.com/)
+
 GraphHopper Directions and Matrix API: (https://graphhopper.com/#directions-api) - 
+
 TinyGeoCoder: (http://tinygeocoder.com/blog/about/) - 
+
 Route-Me: (http://code.google.com/p/route-me/)
 
 # Future Datasets
