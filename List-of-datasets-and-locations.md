@@ -68,7 +68,7 @@ For reference: (http://marc-gis.maps.arcgis.com/apps/OnePane/basicviewer/index.h
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
-# GIS Data \ API's \ Map Services(Free) \ Templates
+### GIS Data \ API's \ Map Services(Free) \ Templates
 
 ### Data
 *Todo - Add links to various spatial data sources...
