@@ -71,6 +71,7 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 ### GIS Data \ Templates
 
 # Data
+*Todo - Add links to various spatial data sources...
 
 # Map Templates
 * BootLeaf - A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. 
