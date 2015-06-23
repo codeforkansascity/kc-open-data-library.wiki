@@ -16,6 +16,9 @@ Updated daily. Dangerous Buildings are scored according to several objective cri
 * [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
 
+* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
 ### Business
 
 You can also search through MO Open Data and see if they have any sort of information that would be useful.
@@ -142,4 +145,3 @@ Most of this would come from the ACS and Census data. Would be super interesting
 
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
-
