@@ -4,6 +4,8 @@
 * [KCPD Crime Data 2015, data.kcmo.gov](https://data.kcmo.org/Crime/KCPD-Crime-Data-2015/kbzx-7ehe) Crime data by address, type of crime, and over time. 
 Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if a crime happened at 414 East 12th Street it’s location is noted as 400 East 12th Street. Police does this to protect victims’ identities.
 
+  Developers see the [KCPD Crime Data 2015 API page](http://dev.socrata.com/foundry/#/data.kcmo.org/geta-wrqs) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+
 * [Sex Offender Registry, Missouri State Highway Patrol](http://www.mshp.dps.mo.gov/CJ38/search.jsp) This page has a download tab, that downloads three .xls files.
 
 ### Land Bank Properties
