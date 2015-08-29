@@ -14,13 +14,16 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 ### Buildings
 * [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
 This is a list of parcels owned by the City of Kansas City, Missouri.
+
 * [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
 This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
+
 * [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)
 Updated daily. Dangerous Buildings are scored according to several objective criteria. The higher the score, the more likely it is that the City will be forced to demolish the property, and the shorter the timeline the property owner has to avoid this. Non-emergency cases start with the owner being given a 30 day Order to Repair or Demolish.
 
 * [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
 * [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
 * [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
@@ -156,7 +159,7 @@ You may be able to scrape it via the county APN -> For example > http://maps.jac
 # Looking for sources
 
 ### Absentee owners
-A list of absentee owners by address - currently they go through KIVA and find properties where the property address does not match the owners address. 
+A list of absentee owners by address - currently they go through KIVA and find properties where the property address does not match the owners address.  [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) might be a way to find, it is a list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
 
 
 
