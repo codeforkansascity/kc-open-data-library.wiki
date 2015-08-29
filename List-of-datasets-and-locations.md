@@ -21,6 +21,8 @@ listing of building permits for new construction, demolition and additions/alter
 * [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
 
+* [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
+
 ### Business
 
 You can also search through MO Open Data and see if they have any sort of information that would be useful.
