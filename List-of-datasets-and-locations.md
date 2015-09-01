@@ -8,6 +8,15 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 
 * [Sex Offender Registry, Missouri State Highway Patrol](http://www.mshp.dps.mo.gov/CJ38/search.jsp) This page has a download tab, that downloads three .xls files.
 
+
+### Reported Issues
+
+* 311
+
+* [Property Violations](https://data.kcmo.org/Housing/Property-Violations/nhtf-e75a) 
+
+  Developers see the [Property Violations](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
 
