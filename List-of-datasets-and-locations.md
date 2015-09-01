@@ -11,11 +11,13 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 
 ### Reported Issues
 
-* 311
+* [311 Call Center Service Requests](https://data.kcmo.org/311/311-Call-Center-Service-Requests/7at3-sxhp) This data set contains call record data from the 311 call center in Kansas City, MO. This dataset used to be published under the name "KCMOPS311". This name was changed to make the dataset name more reflective of it's contents.
+
+  Developers see the [311 Call Center Service Requests API page](http://dev.socrata.com/foundry/#/data.kcmo.org/7at3-sxhp) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
 * [Property Violations](https://data.kcmo.org/Housing/Property-Violations/nhtf-e75a) 
 
-  Developers see the [Property Violations](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+  Developers see the [Property Violations API page](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
