@@ -15,7 +15,7 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 
   Developers see the [311 Call Center Service Requests API page](http://dev.socrata.com/foundry/#/data.kcmo.org/7at3-sxhp) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
-* [Property Violations](https://data.kcmo.org/Housing/Property-Violations/nhtf-e75a) 
+* [Property Violations](https://data.kcmo.org/Housing/Property-Violations/nhtf-e75a) Peter with Legal Aid went through different types of code violations and [scored them](https://slack-files.com/files-pri-safe/T0423273A-F0A2AK6G4/code_citation_rankings_lawmo.pdf?c=1441250607-3e4ec89b97d2979f3b91adefdd320eacf8a96baa), from weakest (1) to strongest (3). 
 
   Developers see the [Property Violations API page](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
