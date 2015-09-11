@@ -15,7 +15,6 @@ Wyandotte County Kansas Neighborhood Resource Center, http://mauwi.wycokck.org/c
 
 Sunlight Foundation "Open Criminal Justice Data" http://sunlightfoundation.com/criminaljustice/
 
-OPENING CRIMINAL JUSTICE DATA http://sunlightfoundation.com/criminaljustice/ (Sunlight Foundation)
 
 # Bureau of Labor Statistics - http://www.bls.gov/data
 Inflation & Prices,
