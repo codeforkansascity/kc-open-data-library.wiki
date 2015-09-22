@@ -1,1 +1,184 @@
-Welcome to the kc-open-data-library wiki!
+# Current Datasets
+
+### Crime Data
+* [KCPD Crime Data 2015, data.kcmo.gov](https://data.kcmo.org/Crime/KCPD-Crime-Data-2015/kbzx-7ehe) Crime data by address, type of crime, and over time. 
+Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if a crime happened at 414 East 12th Street it’s location is noted as 400 East 12th Street. Police does this to protect victims’ identities.
+
+  Developers see the [KCPD Crime Data 2015 API page](http://dev.socrata.com/foundry/#/data.kcmo.org/geta-wrqs) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+
+* [Sex Offender Registry, Missouri State Highway Patrol](http://www.mshp.dps.mo.gov/CJ38/search.jsp) This page has a download tab, that downloads three .xls files.
+
+
+### Reported Issues
+
+* [311 Call Center Service Requests](https://data.kcmo.org/311/311-Call-Center-Service-Requests/7at3-sxhp) This data set contains call record data from the 311 call center in Kansas City, MO. This dataset used to be published under the name "KCMOPS311". This name was changed to make the dataset name more reflective of it's contents.
+
+  Developers see the [311 Call Center Service Requests API page](http://dev.socrata.com/foundry/#/data.kcmo.org/7at3-sxhp) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+
+* [Property Violations](https://data.kcmo.org/Housing/Property-Violations/nhtf-e75a) Peter with Legal Aid went through different types of code violations and [scored them](https://slack-files.com/files-pri-safe/T0423273A-F0A2AK6G4/code_citation_rankings_lawmo.pdf?c=1441250607-3e4ec89b97d2979f3b91adefdd320eacf8a96baa), from weakest (1) to strongest (3). 
+
+  Developers see the [Property Violations API page](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
+
+### Land Bank Properties
+* [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
+
+### Buildings
+* [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
+This is a list of parcels owned by the City of Kansas City, Missouri.
+
+* [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
+This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
+
+* [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)
+Updated daily. Dangerous Buildings are scored according to several objective criteria. The higher the score, the more likely it is that the City will be forced to demolish the property, and the shorter the timeline the property owner has to avoid this. Non-emergency cases start with the owner being given a 30 day Order to Repair or Demolish.
+
+* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+* [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
+
+### Business
+
+You can also search through MO Open Data and see if they have any sort of information that would be useful.
+
+* [Business License Holders, data.kcmo.org](https://data.kcmo.org/Business/Business-License-Holders/pnm4-68wg)
+A business operating in the city must obtain an occupational license. This requirement applies to business entities regardless of their size or composition: corporation, partnership, association, company, individual, or any other type of business arrangement. A few professions, which are licensed by the state--most notably doctors, dentists, and lawyers--are not required to have occupational licenses. To verify if you need a business/occupational license, contact the Business License section at (816) 513-1135.
+
+### Liquor Licenses
+
+* [New Liquor Licenses data.mo.gov](https://data.mo.gov/Regulatory/New-Liquor-Licenses/dymb-xy5c)
+Weekly listing of new Liquor Licenses for the past 3 weeks
+
+
+* [Missouri Active Alcohol License Data data.mo.gov](https://data.mo.gov/Regulatory/Missouri-Active-Alcohol-License-Data/yyhn-562y)
+Current license information of businesses involved in the manufacture, shipping, and/or sale of alcohol in the State of Missouri
+
+
+* [County Clerk License Information, data.mo.gov](https://data.mo.gov/Regulatory/County-Clerk-License-Information/hbmv-rqk9)
+Alcohol Licensing information by County compiled weekly storing 3 weeks at a time
+
+
+* [Missouri Beer, Wine and Liquor Wholesaler List with Zip Code, data.mo.gov](https://data.mo.gov/Regulatory/Missouri-Beer-Wine-and-Liquor-Wholesaler-List-with/fkt2-8smh)
+Listing of current Missouri beer, wine and liquor wholesalers with their associated zip codes. This listing is updated daily.
+
+
+* [Missouri Alcohol Licenses Not Renewed, data.mo.gov](https://data.mo.gov/Regulatory/Missouri-Alcohol-Licenses-Not-Renewed/mtgj-bnbx)
+List of Missouri alcohol licenses not renewed. This dataset is generated during the months of April through July for the license renewal period. This dataset will be empty the rest of the year.
+
+
+* [Missouri Alcohol Licenses Out of Business, data.mo.gov](https://data.mo.gov/Regulatory/Missouri-Alcohol-Licenses-Out-of-Business/nytw-fmz3)
+List of alcohol licenses of businesses who have gone out of business
+
+
+* [Missouri Beer, Wine and Liquor Solicitor List with Zip Code, data.mo.gov](https://data.mo.gov/browse?limitTo=datasets&utf8=%E2%9C%93)
+Listing of all current beer, wine and liquor solicitors and their associated zip code. This is updated daily
+
+### Traffic
+Are there online services that will share their data?  MARC may be another source.
+
+* [Traffic Counts at Signals, data.kcmo.org](https://data.kcmo.org/Traffic/Traffic-Counts-at-Signals/s7kw-x59n)
+Traffic Counts at signals include a link to the traffic study in a pdf. Status of signals is either warranted or under review.
+
+### Bus Transit
+
+* KC Bus Routes by Route in Google Fusion Table, Kansas City Transit Data from Google Public Transit Data Feed (https://code.google.com/p/googletransitdatafeed/wiki/PublicFeeds) - Located at (https://www.google.com/fusiontables/DataSource?docid=12Q-kOL7tSssLOu6uu142OdOyYgCUfE9_HgszYJRt#map:id=3). Generated by converting Route points to polylines then imported to GFT.
+For reference: (http://marc-gis.maps.arcgis.com/apps/OnePane/basicviewer/index.html?appid=952de98f6eda46bd8d45d8658f565973)
+
+### Census
+They have a new [API](http://uscensusbureau.github.io/citysdk/) and some [old docs](http://www.census.gov/data/developers/data-sets.html) about APIs.  
+Also of interest will be the Census Bureau [Relationship Files](http://www.census.gov/geo/maps-data/data/relationship.html) which include the relationship of Census tabulation geography to zip code.
+
+### Misc
+
+* GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
+GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
+
+### GIS Data \ API's \ Map Services(Free) \ Templates
+
+### Data
+*Todo - Add links to various spatial data sources...
+
+### Map Templates
+
+* [BootLeaf, https://github.com/bmcbride/bootleaf] A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. Demo (http://bmcbride.github.io/bootleaf/)
+
+* [BootGMap, https://github.com/aimsmapper/BootGMap] Similar to and based upon BootLeaf, BootGMap was created for use with the Google Maps API and accesses data stored in Google Fusion Tables, also responsive using Bootstrap and jQuery - might be preferred if you require use of the Google Geocoding and GeoLocation API's. This is a work in progress, by Ron House - please fork and add functionality \ improvements. Live Demo (http://ims.jocogov.org/staging/BikeJoCo/)
+
+### API's - just a few of the many, JavaScript only
+
+[Leaflet, http://leafletjs.com/] Great open-source map API with a small footprint and a good selection of plugins (including Geocoding) and engaged community, ideal for mobile map apps. Plugin Page (http://leafletjs.com/plugins.html) - Tutorials: (http://leafletjs.com/examples.html)
+
+[Google Maps, https://developers.google.com/maps/documentation/javascript/tutorial] The map API most users are familiar with - good if you can work within their licensing. Great if you need to use in conjunction with Google's vast list of API's, such as Geocoding and GeoLocation. Tutorials: (https://developers.google.com/maps/documentation/javascript/examples/) - 
+
+[Microsoft (Bing) Maps API, http://www.microsoft.com/maps/developers/web.aspx]
+
+[Nokia Ovi (Here) Maps API, http://api.maps.ovi.com/]
+
+MapQuest: (http://developer.mapquest.com/) - 
+
+OpenStreetMap API: (http://wiki.openstreetmap.org/wiki/API_v0.6)
+
+### Routing \ Geocoding \ Map Services with free (but limited) subscriptions - excluding those already mentioned above...
+CartoDb: (https://cartodb.com/) - 
+
+MapBox: (https://www.mapbox.com/)
+
+GraphHopper Directions and Matrix API: (https://graphhopper.com/#directions-api) - 
+
+TinyGeoCoder: (http://tinygeocoder.com/blog/about/) - 
+
+Route-Me: (http://code.google.com/p/route-me/)
+
+### MARC - Datasets
+We need to detail these
+
+
+* Top page for their data: http://www.marc.org/Data-Economy/Maps-and-GIS
+* GIS Datasets http://www.marc.org/Data-Economy/Maps-and-GIS/GIS-Data/GIS-Datasets
+
+# Future Datasets
+
+### Code Violations
+[Open Property Violations Pre Feb 2010, data.kcmo.gov](https://data.kcmo.org/Neighborhoods/Open-Property-Violations-Pre-Feb-2010/2fsb-zfd7) We would like to see over time to help identify problem properties.
+
+Comment: Eric R. Working on it!
+Should be our highest quality data yet. Also, about 250,000-300,000 observations in the dataset.
+
+### Demographic data
+
+Demographic data recent - ethnicity, race, median household income, age, education, owned versus rental, multi-family versus single family, population count and density.
+
+Comment: Eric R. We are trying to assemble this in house but our timeline is 1-2 months out. It’s fairly challenging for us to assemble this data. The Census is where we get our info. We are going to talk with NYC and see how they pull their ACS/Census data. I’m guessing it’s via API.
+
+### Property value
+KIVA
+This will be a great dataset. We are actively working with Jackson County to create an automatic feed of this data from them to our servers. Data would be available with keys to parcel id and such. We will have all 4 counties worth of data once we get Jackson counties feed built.
+The Data would come from our Treasury division.
+You may be able to scrape it via the county APN -> For example > http://maps.jacksongov.org/PropertyReport/propertyReport.cfm?pid=12-940-05-03-00-0-00-000
+
+
+
+
+# Looking for sources
+
+### Absentee owners
+A list of absentee owners by address - currently they go through KIVA and find properties where the property address does not match the owners address.  [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) might be a way to find, it is a list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
+
+
+
+### Foreclosures - county/state may be sources.
+
+### Population
+Population / number of households moving in/out of a neighborhood (census data, property tax data, car registrations, etc.)
+Most of this would come from the ACS and Census data. Would be super interesting to see this over time. However, neighborhood boundaries shift over time too. Our neighborhood boundaries are presently mapped to census neighborhoods.
+
+### Zoning variances
+Eric R. is check with planning on this but it may be a long-term project.
