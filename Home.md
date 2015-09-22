@@ -1,4 +1,5 @@
-# Current Datasets
+# Current Good Datasets
+These are datasets we feel are good and should be used.  Please add to this list as you find sources.
 
 ### Crime Data
 * [KCPD Crime Data 2015, data.kcmo.gov](https://data.kcmo.org/Crime/KCPD-Crime-Data-2015/kbzx-7ehe) Crime data by address, type of crime, and over time. 
