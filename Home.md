@@ -82,6 +82,10 @@ List of alcohol licenses of businesses who have gone out of business
 * [Missouri Beer, Wine and Liquor Solicitor List with Zip Code, data.mo.gov](https://data.mo.gov/browse?limitTo=datasets&utf8=%E2%9C%93)
 Listing of all current beer, wine and liquor solicitors and their associated zip code. This is updated daily
 
+### Food
+
+* [Food Access Research Atlas](http://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas.aspx) A map and data showing limited access to supermarkets, supercenters, grocery stores, or other sources of healthy and affordable food may make it harder for some Americans to eat a healthy diet.  Has good [documentation](http://www.ers.usda.gov/data-products/food-access-research-atlas/documentation.aspx#definitions) and data is downloadable [http://gis.ers.usda.gov/arcgis/rest/services/foodaccess/MapServer?f=jsapi](http://gis.ers.usda.gov/arcgis/rest/services/foodaccess/MapServer?f=jsapi) through ArcGIS.
+ 
 ### Traffic
 Are there online services that will share their data?  MARC may be another source.
 
