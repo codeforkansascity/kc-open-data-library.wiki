@@ -111,7 +111,11 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 ### Data
 *Todo - Add links to various spatial data sources...
 
-### Map Templates
+### Map and Templates
+
+* [Map Time](http://maptime.io/) is a great resource for OpenStreeMap and has a great "Resource" page. 
+
+* [D3](http://exposedata.com/talk/d3-geo/#0) is a introduction to using D3 for mapping.
 
 * [BootLeaf, https://github.com/bmcbride/bootleaf] A responsive template for building simple and elegant web mapping applications using Bootstrap, jQuery and Leaflet Map API, by Bryan McBride. Demo (http://bmcbride.github.io/bootleaf/)
 
