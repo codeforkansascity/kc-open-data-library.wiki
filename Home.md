@@ -109,10 +109,12 @@ Also of interest will be the Census Bureau [Relationship Files](http://www.censu
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
-### GIS Data \ API's \ Map Services(Free) \ Templates
+## GIS Data \ API's \ Map Services(Free) \ Templates
 
 ### Data
-*Todo - Add links to various spatial data sources...
+
+* [KCMO DataLayers](https://maps.kcmo.org/kcgis/rest/services/external/DataLayers/MapServer)
+* [KMCO Parcel Viewer](http://maps.kcmo.org/apps/parcelviewer/) go to the Download tab
 
 ### Map and Templates
 
@@ -156,10 +158,7 @@ We need to detail these
 * Top page for their data: http://www.marc.org/Data-Economy/Maps-and-GIS
 * GIS Datasets http://www.marc.org/Data-Economy/Maps-and-GIS/GIS-Data/GIS-Datasets
 
-### GIS
 
-* [KCMO DataLayers](https://maps.kcmo.org/kcgis/rest/services/external/DataLayers/MapServer)
-* [KMCO Parcel Viewer](http://maps.kcmo.org/apps/parcelviewer/) go to the Download tab
 
 # Future Datasets
 
