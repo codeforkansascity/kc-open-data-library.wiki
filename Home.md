@@ -20,34 +20,6 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 
   Developers see the [Property Violations API page](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
-### Land Bank Properties
-* [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
-
-### Parcels
-* [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
-This is a list of parcels owned by the City of Kansas City, Missouri.
-
-
-
-### Buildings
-* [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
-This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
-
-* [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)
-Updated daily. Dangerous Buildings are scored according to several objective criteria. The higher the score, the more likely it is that the City will be forced to demolish the property, and the shorter the timeline the property owner has to avoid this. Non-emergency cases start with the owner being given a 30 day Order to Repair or Demolish.
-
-* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
-
-* [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
-* [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
-
-* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
-
-* [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
 
 ### Business
 
@@ -109,6 +81,41 @@ Also of interest will be the Census Bureau [Relationship Files](http://www.censu
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
+## Buildings, Parcels, Lots
+
+### Land Bank Properties
+* [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
+
+### Parcels
+See also, GIS section.
+* [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
+This is a list of parcels owned by the City of Kansas City, Missouri.
+
+### Loan
+
+* [Home Mortgage Applicaiton/Loan data](http://www.consumerfinance.gov/hmda/).  Data is  loan level data, 
+but has a census tract identifier. You will have to following the links to the download section.  
+It has a nice preview, and data is avaliable in csv, json, as well as others.  
+
+### Buildings
+* [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
+This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
+
+* [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)
+Updated daily. Dangerous Buildings are scored according to several objective criteria. The higher the score, the more likely it is that the City will be forced to demolish the property, and the shorter the timeline the property owner has to avoid this. Non-emergency cases start with the owner being given a 30 day Order to Repair or Demolish.
+
+* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+* [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+
+* [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
 ## GIS Data \ API's \ Map Services(Free) \ Templates
 
 ### Data
