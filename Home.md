@@ -23,10 +23,13 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
 
-### Buildings
+### Parcels
 * [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
 This is a list of parcels owned by the City of Kansas City, Missouri.
 
+
+
+### Buildings
 * [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
 This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
 
@@ -152,6 +155,11 @@ We need to detail these
 
 * Top page for their data: http://www.marc.org/Data-Economy/Maps-and-GIS
 * GIS Datasets http://www.marc.org/Data-Economy/Maps-and-GIS/GIS-Data/GIS-Datasets
+
+### GIS
+
+* [KCMO DataLayers](https://maps.kcmo.org/kcgis/rest/services/external/DataLayers/MapServer)
+* [KMCO Parcel Viewer](http://maps.kcmo.org/apps/parcelviewer/) go to the Download tab
 
 # Future Datasets
 
