@@ -88,7 +88,7 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 
 ### Parcels
 See also, GIS section.
-* [Delinquent Land Tax](http://www.16thcircuit.org/delinquent-land-tax) has all properties that have gone through tax foreclosure in the 16th Circuit Cur of Jackson County, Missouri (NOT MACHINE READABLE)
+* [Delinquent Land Tax](http://www.16thcircuit.org/delinquent-land-tax) has all properties that have gone through tax foreclosure in the 16th Circuit Court of Jackson County, Missouri (NOT MACHINE READABLE)
 * [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
 This is a list of parcels owned by the City of Kansas City, Missouri.
 
