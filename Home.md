@@ -117,6 +117,12 @@ listing of building permits for new construction, demolition and additions/alter
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
 
 * [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
+
+### Building Meta Data
+
+* [KCMO Land Use Codes](https://data.kcmo.org/Land-Use/Land-Use-Codes/24u6-hh4w) This table contains a code for how land use is labeled, along with a description of what that code means.
+
+
 ## GIS Data \ API's \ Map Services(Free) \ Templates
 
 ### Data
