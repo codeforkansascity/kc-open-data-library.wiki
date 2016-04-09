@@ -172,7 +172,9 @@ We need to detail these
 * Top page for their data: http://www.marc.org/Data-Economy/Maps-and-GIS
 * GIS Datasets http://www.marc.org/Data-Economy/Maps-and-GIS/GIS-Data/GIS-Datasets
 
+### About City and State
 
+* [U.S. City & County Web Data API](http://api.sba.gov/doc/geodata.html) This geographic names data set provides a “mashup” of URLs for official city and county government web sites and city and county location data from the [USGS Geographic Names Information System (GNIS)](http://geonames.usgs.gov/). GNIS data includes incorporated places, census designated areas, unincorporated places, counties, and populated places. [http://api.sba.gov/doc/geodata.html](http://api.sba.gov/doc/geodata.html)
 
 # Future Datasets
 
