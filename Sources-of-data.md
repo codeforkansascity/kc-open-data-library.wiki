@@ -9,6 +9,7 @@
 * http://arcgisweb.jacksongov.org/arcgis/rest/services
 * ArcGIS http://opendata.arcgis.com/datasets?q=jackson+county+mo&page=2&sort_by=updated_at
 * http://www.jacksongov.org/content/3310/3348/4309/4315.aspx no online data, but has some documentation of data they have.
+* http://maps.jacksongov.org/parcelviewer/ Parcel Viewer
 
 ## KCMO
 * Over all index is  https://maps.kcmo.org/kcgis/rest/services/external.
