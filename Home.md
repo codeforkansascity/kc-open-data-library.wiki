@@ -81,7 +81,10 @@ Also of interest will be the Census Bureau [Relationship Files](http://www.censu
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
 GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Download tab > “Other?” I can display them on the map via Layers > TIF, PIEA, ETC.
 
-## Buildings, Parcels, Lots
+## Parks, Boulevards, Buildings, Parcels, Lots
+
+### Kansas City Missouri Parks and Boulevards Map
+A map of Kansas City Missouri [Parks and Boulevards](https://data.kcmo.org/dataset/Kansas-City-Missouri-Parks-and-Boulevards-Map/h5fe-gwsc),  in the correct format to allow for shapefile/kml/geojson extraction.
 
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
