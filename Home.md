@@ -20,6 +20,8 @@ Eric: Crime Data is accurate, but rounded to the nearest 100 level block. So if 
 
   Developers see the [Property Violations API page](http://dev.socrata.com/foundry/#/data.kcmo.org/nhtf-e75a) it contains documentation on getting API keys, the updated API endpoints (search within_polygon), and documentation on the fields.
 
+  * [Failure to Register Vacants](https://data.kcmo.org/Housing/Failure-to-Register-Vacants/gcsv-q7a9) Based on Property Violations
+
 
 ### Business
 
