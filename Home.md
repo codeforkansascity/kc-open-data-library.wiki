@@ -93,6 +93,8 @@ A map of Kansas City Missouri [Parks and Boulevards](https://data.kcmo.org/datas
 
 ### Parcels
 See also, GIS section.
+
+* [Geocoded Kansas City Addresses](https://data.kcmo.org/GIS/Geocoded-Kansas-City-Addresses/3639-4c86) A list of addresses in Kansas City as of 3/9/16 that have been geocoded by the city and provide latitude and longitude.
 * [Delinquent Land Tax](http://www.16thcircuit.org/delinquent-land-tax) has all properties that have gone through tax foreclosure in the 16th Circuit Court of Jackson County, Missouri (NOT MACHINE READABLE)
 * [City Owned Parcels](https://data.kcmo.org/Property/City-Owned-Parcels/3t3u-dnp5)
 This is a list of parcels owned by the City of Kansas City, Missouri.
