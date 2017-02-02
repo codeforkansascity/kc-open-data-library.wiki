@@ -221,3 +221,10 @@ Most of this would come from the ACS and Census data. Would be super interesting
 
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
+
+## Other Data Sites 
+
+These have been suggested, so let us know if they are useful to you.
+
+* [http://data.world](http://data.world) Discover and share cool data, connect with interesting people, and work together to solve problems faster.
+* [http://plenar.io/](http://plenar.io/) Plenario is a centralized hub for open datasets from around the world, ready to search and download.  You can add data at this site.
