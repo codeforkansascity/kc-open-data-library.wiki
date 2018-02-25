@@ -106,11 +106,15 @@ but has a census tract identifier. You will have to following the links to the d
 It has a nice preview, and data is avaliable in csv, json, as well as others.  
 
 ### Buildings
-* [Demolished Dangerous Buildings](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
+* [Demolished Dangerous Buildings, data.kcmo.org](https://data.kcmo.org/dataset/Demolished-Dangerous-Buildings/u8q5-qug6)
 This is a list of buildings that were once on the dangerous buildings list (https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx) but have been demolished. Once a structure is demolished it is removed from the dangerous buildings list.
 
 * [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)
 Updated daily. Dangerous Buildings are scored according to several objective criteria. The higher the score, the more likely it is that the City will be forced to demolish the property, and the shorter the timeline the property owner has to avoid this. Non-emergency cases start with the owner being given a 30 day Order to Repair or Demolish.
+
+* [$10M Demolition List, data.kcmo.org](https://data.kcmo.org/Housing/-10M-Demolition-List/843w-mn7j) This dataset contains a list of the dangerous buildings that are scheduled to be demolished through the $10,000,000 demolition program. 
+
+   How is this different than the [dangerous buildings list](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)? - This is a list of the structures that are being demolished through the $10M program. No additional buildings will be added to the $10M Demolition list, however as the city discovers new dangerous buildings they will be added to the [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx). This dataset also contains additional information on the status of dangerous buildings being demolished.
 
 * [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
