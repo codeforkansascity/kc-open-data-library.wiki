@@ -232,3 +232,4 @@ These have been suggested, so let us know if they are useful to you.
 
 * [http://data.world](http://data.world) Discover and share cool data, connect with interesting people, and work together to solve problems faster.
 * [http://plenar.io/](http://plenar.io/) Plenario is a centralized hub for open datasets from around the world, ready to search and download.  You can add data at this site.
+* [https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars) Detailing the Factors Behind Traffic Fatalities on our Roads - FARS is a nationwide census providing NHTSA, Congress and the American public yearly data regarding fatal injuries suffered in motor vehicle traffic crashes.
