@@ -78,6 +78,11 @@ For reference: (http://marc-gis.maps.arcgis.com/apps/OnePane/basicviewer/index.h
 They have a new [API](http://uscensusbureau.github.io/citysdk/) and some [old docs](http://www.census.gov/data/developers/data-sets.html) about APIs.  
 Also of interest will be the Census Bureau [Relationship Files](http://www.census.gov/geo/maps-data/data/relationship.html) which include the relationship of Census tabulation geography to zip code.
 
+### Election
+
+* KCMO Election Precincts 2012, A dataset of the 2012 KCMO Voter Election Precincts. This map was built using four counties datasets and may not be the most up-to-date. However, it is the most recent file that KCMO has on record. 
+GIS Data -> https://data.kcmo.org/GIS/KCMO-Election-Precincts-2012/rhmh-gw3p/data?enable_2017_grid_view_refresh_for_users_who_can_create_datasets=true
+
 ### Misc
 
 * GIS/Polygon data for Economic incentive districts - EDC and tax abatement boundaries (including MO 353), LCRA, historic, Urban Renewal - so we should show there outlines on a map..
