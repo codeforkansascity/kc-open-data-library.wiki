@@ -231,6 +231,33 @@ Most of this would come from the ACS and Census data. Would be super interesting
 ### Zoning variances
 Eric R. is check with planning on this but it may be a long-term project.
 
+### Kansas City Metropolitan Area Data
+According to the U.S. Census Bureau, there are 14 counties in the metropolitan Kansas City area. The anchor city for this area is Kansas City, MO. So far most of the data gathered by Code for KC comes from there and from the Unified Government of Wyandotte County on the Kansas side of the state line. 
+
+In order to serve the entire metro area, data from other cities and counties would be useful. In addition to the anchor city, there are four other large cities in the metro area. All have populations of at least 100,000: 
+* Overland Park, KS
+* Kansas City, KS (included in the Unified Government data)
+* Olathe, KS
+* Independence, MO
+
+Counties in the metro area (in order of population size) are:
+* Jackson County, MO
+* Johnson County, KS
+* Clay County, MO
+* Wyandotte County, KS
+* Cass County, MO
+* Platte County, MO
+* Leavenworth County, KS
+* Miami County, KS
+* Lafayette County, MO
+* Ray County, MO
+* Clinton County, MO
+* Bates County, MO
+* Linn County, KS
+* Caldwell County, MO
+
+More information about the metropolitan area (including lists of smaller municipalities) can be found [Metropolitan Kansas City Wiki](https://en.wikipedia.org/wiki/Kansas_City_metropolitan_area#Counties).
+
 ## Other Data Sites 
 
 These have been suggested, so let us know if they are useful to you.
