@@ -239,7 +239,7 @@ Eric R. is check with planning on this but it may be a long-term project.
 According to the U.S. Census Bureau, there are 14 counties in the metropolitan Kansas City area. The anchor city for this area is Kansas City, MO. So far most of the data gathered by Code for KC comes from there and from the Unified Government of Wyandotte County on the Kansas side of the state line. 
 
 In order to serve the entire metro area, data from other cities and counties would be useful. In addition to the anchor city, there are four other large cities in the metro area. All have populations of at least 100,000: 
-* Overland Park, KS
+* Overland Park, KS -- For more information about open records, contact the city's Freedom of Information Officer at 913-895-6150.
 * Kansas City, KS (included in the Unified Government data)
 * Olathe, KS
 * Independence, MO
