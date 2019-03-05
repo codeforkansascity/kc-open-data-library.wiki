@@ -240,7 +240,7 @@ According to the U.S. Census Bureau, there are 14 counties in the metropolitan K
 
 In order to serve the entire metro area, data from other cities and counties would be useful. In addition to the anchor city, there are four other large cities in the metro area. All have populations of at least 100,000: 
 * Overland Park, KS -- For more information about access to open records, contact the city's Freedom of Information Officer at 913-895-6150.
-* Kansas City, KS (included in the Unified Government of Wyandotte County) -- Maps and tabular data are available through the Unified Government's [DotMaps Public Web Mapper](https://wycokck.org/GSS/DotMaps.aspx).
+* Kansas City, KS (included in the Unified Government of Wyandotte County) -- Maps and tabular data are available through the Unified Government's [DotMaps Public Web Mapper](https://wycokck.org/GSS/DotMaps.aspx). To make a an open records request, contact the [Clerk's office](https://wycokck.org/Clerk/Records.aspx).
 * Olathe, KS
 * Independence, MO
 
