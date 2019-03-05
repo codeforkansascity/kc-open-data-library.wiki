@@ -232,8 +232,8 @@ Most of this would come from the ACS and Census data. Would be super interesting
 Eric R. is check with planning on this but it may be a long-term project.
 
 ### State Data
-* Kansas -- Information, including the complete Kansas Open Records Act and a summary and explanation of the Act produced by the Kansas Attorney General, is available [HERE](http://www.ksag.org). 
-* Missouri
+* Kansas -- Information about the Kansas Open Records Act is available from the [Kansas Attorney General's Office](http://www.ksag.org).
+* Missouri -- Information about Missouri's Sunshine Law is available from the [Missouri Attorney General's Office](https://ago.mo.gov/missouri-law/sunshine-law).
 
 ### Kansas City Metropolitan Area Data
 According to the U.S. Census Bureau, there are 14 counties in the metropolitan Kansas City area. The anchor city for this area is Kansas City, MO. So far most of the data gathered by Code for KC comes from there and from the Unified Government of Wyandotte County on the Kansas side of the state line. 
