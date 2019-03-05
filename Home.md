@@ -245,7 +245,7 @@ In order to serve the entire metro area, data from other cities and counties wou
 * Independence, MO -- To obtain public records, either contact the appropriate city office informally or submit an official request to the [City Clerk](http://www.ci.independence.mo.us/CityClerk/RecordsRequest).
 
 Counties in the metro area (in order of population size) are:
-* Jackson County, MO
+* Jackson County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law if available [HERE](https://www.jacksongov.org/DocumentCenter/View/232/12-Records-Retention-and-Open-Records-PDF?bidId=).
 * Johnson County, KS
 * Clay County, MO
 * Wyandotte County, KS
