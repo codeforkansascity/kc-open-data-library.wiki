@@ -248,12 +248,12 @@ Counties in the metro area (in order of population size) are:
 * Jackson County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available [HERE](https://www.jacksongov.org/DocumentCenter/View/232/12-Records-Retention-and-Open-Records-PDF?bidId=).
 * Johnson County, KS -- Online public datasets are available through the county's [Automated Information Mapping System](http://aims.jocogov.org/AIMSData/FreeData.aspx). To make an open recors request, contact the [County Manager](https://www.jocogov.org/dept/county-manager-office/home). 
 * Clay County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available from the [County Administrator](https://www.claycountymo.gov/transparency).
-* Wyandotte County, KS (included in the Unified Government of Wyandotte County) -- Open data is available through UG Open Data. Maps and tabular data are available through the Unified Government's DotMaps Public Web Mapper. To make a an open records request, contact the Clerk's office.
+* Wyandotte County, KS (included in the Unified Government of Wyandotte County) -- See Kansas City, KS listed above.
 * Cass County, MO -- 
 * Platte County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available from the [County Clerk](https://www.co.platte.mo.us/sunshine-requests?rq=sunshine%20law).
 * Leavenworth County, KS
 * Miami County, KS -- Information about how to obtain public records in accordance with the state's Open Records Act is available from the [County Clerk](http://www.miamicountyks.org/261/Request-a-Record).
-* Lafayette County, MO
+* Lafayette County, MO -- GIS maps are available [HERE](https://lafayettegis.integritygis.com/H5/Index.html?viewer=lafayette). 
 * Ray County, MO
 * Clinton County, MO
 * Bates County, MO
