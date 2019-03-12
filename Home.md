@@ -252,7 +252,7 @@ Counties in the metro area (in order of population size) are:
 * Cass County, MO -- 
 * Platte County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available from the [County Clerk](https://www.co.platte.mo.us/sunshine-requests?rq=sunshine%20law).
 * Leavenworth County, KS
-* Miami County, KS
+* Miami County, KS -- Information about how to obtain public records in accordance with the state's Open Records Act is available from the [County Clerk](http://www.miamicountyks.org/261/Request-a-Record).
 * Lafayette County, MO
 * Ray County, MO
 * Clinton County, MO
