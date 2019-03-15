@@ -254,7 +254,7 @@ Counties in the metro area (in order of population size) are:
 * Leavenworth County, KS
 * Miami County, KS -- Information about how to obtain public records in accordance with the state's Open Records Act is available from the [County Clerk](http://www.miamicountyks.org/261/Request-a-Record).
 * Lafayette County, MO -- GIS maps are available [HERE](https://lafayettegis.integritygis.com/H5/Index.html?viewer=lafayette). 
-* Ray County, MO --
+* Ray County, MO -- Information about how to obtain public records in accordance with the state's OSunshine Law is available from the [County Clerk](http://raycountymo.com/raycountyclerk.html).
 * Clinton County, MO --
 * Bates County, MO
 * Linn County, KS
