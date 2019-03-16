@@ -256,7 +256,7 @@ Counties in the metro area (in order of population size) are:
 * Lafayette County, MO -- GIS maps are available [HERE](https://lafayettegis.integritygis.com/H5/Index.html?viewer=lafayette). 
 * Ray County, MO -- Information about how to obtain public records in accordance with the state's OSunshine Law is available from the [County Clerk](http://raycountymo.com/raycountyclerk.html).
 * Clinton County, MO --
-* Bates County, MO
+* Bates County, MO --
 * Linn County, KS
 * Caldwell County, MO
 
