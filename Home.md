@@ -138,6 +138,8 @@ listing of building permits for new construction, demolition and additions/alter
 
 * [KCMO Land Use Codes](https://data.kcmo.org/Land-Use/Land-Use-Codes/24u6-hh4w) This table contains a code for how land use is labeled, along with a description of what that code means.
 
+* Approximate Building Area is now in the [Address API](http://address-api.codeforkc.org/) see [API Docs](http://dev-api.codeforkc.org/api-docs/#!//get_address_attributes_city_id_version_cityId) at the bottom.  The Microsoft Bldg Outline (https://github.com/Microsoft/USBuildingFootprints) file was used, converted the polygons to centroids, then determined which centroids fell within each of the KC Parcels (polygon) file from KCMO Parcel Finder.
+
 
 ## GIS Data \ API's \ Map Services(Free) \ Templates
 
