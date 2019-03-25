@@ -244,7 +244,7 @@ In order to serve the entire metro area, data from other cities and counties wou
 * Overland Park, KS -- For more information about access to open records, contact the city's Freedom of Information Officer at 913-895-6150.
 * Kansas City, KS (included in the Unified Government of Wyandotte County) -- Open data is available through [UG Open Data](http://yourdata.wycokck.org/). Maps and tabular data are available through the Unified Government's [DotMaps Public Web Mapper](https://wycokck.org/GSS/DotMaps.aspx). To make a an open records request, contact the [Clerk's office](https://wycokck.org/Clerk/Records.aspx).
 * Olathe, KS -- To make an open records request, contact the [City Clerk](https://www.olatheks.org/government/city-clerk/public-records-requests/request-for-public-records).
-* Independence, MO -- To obtain public records, either contact the appropriate city office informally or submit an official request to the [City Clerk](http://www.ci.independence.mo.us/CityClerk/RecordsRequest).
+* Independence, MO -- Open data is available through [Open Independence](http://www.ci.independence.mo.us/open/). To obtain other public records, either contact the appropriate city office informally or submit an official request to the [City Clerk](http://www.ci.independence.mo.us/CityClerk/RecordsRequest).
 
 Counties in the metro area (in order of population size) are:
 * Jackson County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available [HERE](https://www.jacksongov.org/DocumentCenter/View/232/12-Records-Retention-and-Open-Records-PDF?bidId=).
