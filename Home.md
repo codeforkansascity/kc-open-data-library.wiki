@@ -32,6 +32,8 @@ A business operating in the city must obtain an occupational license. This requi
 
 * City of Independence [business licenses](http://www.ci.independence.mo.us/Open/businesslicense). Data formats include csv and json. Information available includes address, business name, SIC, business description, status, start date, effective date, account status, account status description, latitude, longitude, number of employees, employee range, and whether it is a home-based business. 
 
+* City of Independence [contractor licenses](http://www.ci.independence.mo.us/Open/contractorlicense). Data formats include csv and json. Information available includes license number, buiding name, business address, phone number, contractor type, status, application date, and expiration date.
+
 ### Liquor Licenses
 
 * [New Liquor Licenses data.mo.gov](https://data.mo.gov/Regulatory/New-Liquor-Licenses/dymb-xy5c)
