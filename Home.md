@@ -30,6 +30,8 @@ You can also search through MO Open Data and see if they have any sort of inform
 * [Business License Holders, data.kcmo.org](https://data.kcmo.org/Business/Business-License-Holders/pnm4-68wg)
 A business operating in the city must obtain an occupational license. This requirement applies to business entities regardless of their size or composition: corporation, partnership, association, company, individual, or any other type of business arrangement. A few professions, which are licensed by the state--most notably doctors, dentists, and lawyers--are not required to have occupational licenses. To verify if you need a business/occupational license, contact the Business License section at (816) 513-1135.
 
+* City of Independence [business licenses](http://www.ci.independence.mo.us/Open/businesslicense). Data formats include csv and json. Information available includes address, business name, SIC, business description, status, start date, effective date, account status, account status description, latitude, longitude, number of employees, employee range, and whether it is a home-based business. 
+
 ### Liquor Licenses
 
 * [New Liquor Licenses data.mo.gov](https://data.mo.gov/Regulatory/New-Liquor-Licenses/dymb-xy5c)
