@@ -146,6 +146,8 @@ listing of building permits for new construction, demolition and additions/alter
 
 * City of Independence [Building Permits](http://www.ci.independence.mo.us/Open/BuildingPermits) issued in the past three months. Data formats available include csv and json. Available information includes permit number, type code, description, address, estimated cost, date issued, latitude, and longitude. 
 
+* City of Independence active [rental properties](http://www.ci.independence.mo.us/Open/rentals). Formats include csv and json. Available information includes rental address, landlord name, landlord address, license number, and status.
+
 ### Building Meta Data
 
 * [KCMO Land Use Codes](https://data.kcmo.org/Land-Use/Land-Use-Codes/24u6-hh4w) This table contains a code for how land use is labeled, along with a description of what that code means.
