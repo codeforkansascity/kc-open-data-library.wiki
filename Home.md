@@ -36,6 +36,8 @@ A business operating in the city must obtain an occupational license. This requi
 
 * City of Independence [Limited Liability Companies (LLCs)](http://www.ci.independence.mo.us/Open/llc). Data formats include csv and json. Information available includes license number, business name, and natural person name.
 
+* City of Independence [landlord licenses](http://www.ci.independence.mo.us/Open/landlordlicense). Data formats include csv and json. Information availale includes license number, business name, status, application date, and expiration date. You may also be interested in the data on rental properties, which is listed below in the Buildings section.
+
 ### Liquor Licenses
 
 * [New Liquor Licenses data.mo.gov](https://data.mo.gov/Regulatory/New-Liquor-Licenses/dymb-xy5c)
@@ -146,7 +148,7 @@ listing of building permits for new construction, demolition and additions/alter
 
 * City of Independence [Building Permits](http://www.ci.independence.mo.us/Open/BuildingPermits) issued in the past three months. Data formats available include csv and json. Available information includes permit number, type code, description, address, estimated cost, date issued, latitude, and longitude. 
 
-* City of Independence active [rental properties](http://www.ci.independence.mo.us/Open/rentals). Formats include csv and json. Available information includes rental address, landlord name, landlord address, license number, and status.
+* City of Independence active [rental properties](http://www.ci.independence.mo.us/Open/rentals). Formats include csv and json. Available information includes rental address, landlord name, landlord address, license number, and status. 
 
 ### Building Meta Data
 
