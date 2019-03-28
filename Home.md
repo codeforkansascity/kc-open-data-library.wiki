@@ -153,7 +153,7 @@ listing of building permits for new construction, demolition and additions/alter
 
 * City of Independence active [rental properties](http://www.ci.independence.mo.us/Open/rentals). Formats include csv and json. Available information includes rental address, landlord name, landlord address, license number, and status. 
 
-* City of Independence active [property management violation cases](http://www.ci.independence.mo.us/Open/codeviolations). Formats include csv and json. Available information includes case number, status, case type, address, latitude, longitude, contact, description, case date. 
+* City of Independence active [property maintenance violation cases](http://www.ci.independence.mo.us/Open/codeviolations). Formats include csv and json. Available information includes case number, status, case type, address, latitude, longitude, contact, description, case date. 
 
 ### Building Meta Data
 
