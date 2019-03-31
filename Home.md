@@ -36,7 +36,7 @@ A business operating in the city must obtain an occupational license. This requi
 
 * City of Independence [Limited Liability Companies (LLCs)](http://www.ci.independence.mo.us/Open/llc). Data formats include csv and json. Information available includes license number, business name, and natural person name.
 
-* City of Independence [landlord licenses](http://www.ci.independence.mo.us/Open/landlordlicense). Data formats include csv and json. Information availale includes license number, business name, status, application date, and expiration date. You may also be interested in the data on rental properties, which is listed below in the Buildings section.
+* City of Independence [landlord licenses](http://www.ci.independence.mo.us/Open/landlordlicense). Data formats include csv and json. Information available includes license number, business name, status, application date, and expiration date. You may also be interested in the data on rental properties, which is listed below in the Buildings section.
 
 ### Liquor Licenses
 
@@ -70,6 +70,8 @@ Listing of all current beer, wine and liquor solicitors and their associated zip
 ### Food
 
 * [Food Access Research Atlas](http://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas.aspx) A map and data showing limited access to supermarkets, supercenters, grocery stores, or other sources of healthy and affordable food may make it harder for some Americans to eat a healthy diet.  Has good [documentation](http://www.ers.usda.gov/data-products/food-access-research-atlas/documentation.aspx#definitions) and data is downloadable [http://gis.ers.usda.gov/arcgis/rest/services/foodaccess/MapServer?f=jsapi](http://gis.ers.usda.gov/arcgis/rest/services/foodaccess/MapServer?f=jsapi) through ArcGIS.
+
+* City of Independence [Restaurant Violations](http://www.ci.independence.mo.us/Open/restaurantinspections), all violations observed during food inspections in the last year. Data formats include csv and json. Information available includes name of the restaurant, address, whether smoking is allowed, whether it is an excellence award winner, latitude, longitude, violation date, violation, and whether there was a critical violation. 
  
 ### Traffic
 Are there online services that will share their data?  MARC may be another source.
