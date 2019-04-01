@@ -109,9 +109,11 @@ GIS Data -> http://maps.kcmo.org/apps/parcelviewer/ Is it contained in the Downl
 ### Kansas City Missouri Parks and Boulevards Map
 A map of Kansas City Missouri [Parks and Boulevards](https://data.kcmo.org/dataset/Kansas-City-Missouri-Parks-and-Boulevards-Map/h5fe-gwsc),  in the correct format to allow for shapefile/kml/geojson extraction.
 
-### City of Independence Parks
-[All parks](http://www.ci.independence.mo.us/Open/parks) located in the city. The available format is json.
+### City of Independence Recreation
+* [All parks](http://www.ci.independence.mo.us/Open/parks) located in the city. The available format is json.
 
+* [All trails](http://www.ci.independence.mo.us/Open/trails) located in the city. The available format is json.
+ 
 ### Land Bank Properties
 * [Land Bank Data, data.kcmo.gov](https://data.kcmo.org/Property/Land-Bank-Data/2ebw-sp7f) 
 
