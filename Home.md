@@ -289,7 +289,7 @@ Counties in the metro area (in order of population size) are:
 * Clinton County, MO -- Information about how to obtain public records in accordance with the state's Sunshine Law is available from the [County Clerk](http://clintoncomo.org/government/courthouse/county-clerk/), the [Circuit Clerk](http://clintoncomo.org/government/courthouse/circuit-clerk/), and the [Recorder of Deeds](http://clintoncomo.org/government/courthouse/recorder-of-deeds/).
 * Bates County, MO --
 * Linn County, KS -- Digital map files are available from the [GIS/Mapping Department](https://www.linncountyks.com/departments/gismapping). Information about how to obtain public records in accordance with the state's Open Records Law is available from the [Master County Clerk](https://www.linncountyks.com/elected-officials/county-clerk).
-* Caldwell County, MO -- Information about how to obain public records in accordance with the state's Sunshine Law is available from the [County Clerk](countyclerk1@gmail.com).
+* Caldwell County, MO -- Information about how to obain public records in accordance with the state's Sunshine Law is available from the [County Clerk](https://www.caldwellco.missouri.org/county-clerk/).
 
 More information about the metropolitan area (including lists of smaller municipalities) can be found [Metropolitan Kansas City Wiki](https://en.wikipedia.org/wiki/Kansas_City_metropolitan_area#Counties).
 
