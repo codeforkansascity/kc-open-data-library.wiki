@@ -142,15 +142,17 @@ Updated daily. Dangerous Buildings are scored according to several objective cri
 
    How is this different than the [dangerous buildings list](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx)? - This is a list of the structures that are being demolished through the $10M program. No additional buildings will be added to the $10M Demolition list, however as the city discovers new dangerous buildings they will be added to the [Dangerous Buildings List, data.kcmo.org](https://data.kcmo.org/Property/Dangerous-Buildings-List/ax3m-jhxx). This dataset also contains additional information on the status of dangerous buildings being demolished.
 
-* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+* [Permits - Core Dataset - Development](https://data.kcmo.org/Development/Permits-Core-Dataset/ue52-x8g8) This dataset contains Permits from the CompassKC system. It is structured according to the Building & Land Development Specification. Specifically, this dataset is the "core" portion of the standard. Information about the standard can be found.
 
-* [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
-* [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
-listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+* Permits, older datasets
 
-* [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
+    * [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+    * [2010-2013 Building Permit Listing, data.kcmo.gov](https://data.kcmo.org/Construction/2010-2013-Building-Permit-Listing/vcj3-ncb3)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+    * [2000-2009 Building Permit Listing](https://data.kcmo.org/Construction/2000-2009-Building-Permit-Listing/cvnj-fvgf)
+listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
+    * [2014 January to March Building Permit Listing](https://data.kcmo.org/Construction/2014-January-to-March-Building-Permit-Listing/me2w-29tx) 
 listing of building permits for new construction, demolition and additions/alterations/repairs and their characteristics
 
 * [Buildings](https://data.kcmo.org/Property/Buildings/s2zp-r9v6) list of buildings, housefacts, last updated September 25, 2014.  Contains  Building ID, Parcel ID, Building Type, address of building, Lat, Lng, owner name & address.
