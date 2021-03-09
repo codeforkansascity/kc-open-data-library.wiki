@@ -299,6 +299,7 @@ More information about the metropolitan area (including lists of smaller municip
 
 These have been suggested, so let us know if they are useful to you.
 
+* [James R. DeLisle "Show Me the Data"](https://jrdelisle.com/wheres_it/). Their are non-traditional sources cited on this page, you can join our journey into the world of "big data." As you will find, this new regime is characterized by an explosion of data from disparate sources that are continuously expanding in scope and rapidly replenished.
 * [http://data.world](http://data.world) Discover and share cool data, connect with interesting people, and work together to solve problems faster.
 * [http://plenar.io/](http://plenar.io/) Plenario is a centralized hub for open datasets from around the world, ready to search and download.  You can add data at this site.
 * [https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars) Detailing the Factors Behind Traffic Fatalities on our Roads - FARS is a nationwide census providing NHTSA, Congress and the American public yearly data regarding fatal injuries suffered in motor vehicle traffic crashes.
